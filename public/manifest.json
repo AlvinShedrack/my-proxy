@@ -1,0 +1,17 @@
+{
+  "name": "CODA Proxy App",
+  "short_name": "Proxy App",
+  "description": "Installable proxy dashboard for Android, iPhone, and desktop",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#243865",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    }
+  ]
+}

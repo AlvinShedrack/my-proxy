@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>CODA Proxy App</title>
+
+  <link rel="manifest" href="manifest.json" />
+  <meta name="theme-color" content="#243865" />
+
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-title" content="CODA Proxy" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <header>
+    <h1>CODA Proxy App</h1>
+    <p>Installable proxy dashboard for phone and desktop</p>
+  </header>
+
+  <main class="container">
+
+    <section class="card status-card">
+      <h2>Proxy Status</h2>
+
+      <div class="status-row">
+        <span>Status</span>
+        <strong id="proxyStatus">Checking...</strong>
+      </div>
+
+      <div class="status-row">
+        <span>Proxy Port</span>
+        <strong id="proxyPort">---</strong>
+      </div>
+
+      <div class="status-row">
+        <span>Username</span>
+        <strong id="proxyUsername">---</strong>
+      </div>
+
+      <div class="status-row">
+        <span>Password</span>
+        <strong id="proxyPassword">---</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Available Proxy Addresses</h2>
+      <p class="muted">
+        Use one of these IP addresses on another device connected to the same Wi-Fi.
+      </p>
+
+      <div id="addressList" class="address-list">
+        Loading addresses...
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Manual Phone Setup</h2>
+
+      <div class="steps">
+        <h3>Android</h3>
+        <ol>
+          <li>Connect phone to the same Wi-Fi as this computer.</li>
+          <li>Open Wi-Fi settings.</li>
+          <li>Tap your connected Wi-Fi.</li>
+          <li>Choose Proxy: Manual.</li>
+          <li>Enter proxy IP and port shown above.</li>
+          <li>Save settings.</li>
+        </ol>
+
+        <h3>iPhone</h3>
+        <ol>
+          <li>Connect iPhone to the same Wi-Fi.</li>
+          <li>Open Settings → Wi-Fi.</li>
+          <li>Tap the information icon next to your Wi-Fi.</li>
+          <li>Scroll to Configure Proxy.</li>
+          <li>Select Manual.</li>
+          <li>Enter proxy server IP and port.</li>
+          <li>Save.</li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="card warning-card">
+      <h2>Important Limitation</h2>
+      <p>
+        This app can be installed on Android or iPhone as a Home Screen app.
+        However, the actual proxy server must run on a device that supports Node.js,
+        such as a Windows laptop, Linux server, Mac, VPS, or Android with Termux.
+      </p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>CODA Proxy App</p>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
